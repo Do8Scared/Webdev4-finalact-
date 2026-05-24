@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Local Tourism Feedback System</title>
+        <link href="styles.css" rel="stylesheet">    
+    </head>
+
+    <body>
+        <!-- 1. Banner Image  -->
+         <div class="banner">
+            <img src="images/bannerimg.jpg" alt="Tourism Banner" />
+         </div>
+
+        <!-- Main Content -->
+        <!-- 2. Visitor Info -->
+         <div class="main-content">
+        <h1>Visitor Information</h1>
+        <form id="visitor-info-form">
+            <!-- Name -->
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br>
+              <!-- Foreign or Local -->
+            <label for="nationality">Nationality:</label><br>
+            <input type="radio" id="foreign" name="visitor-type" value="foreign" required>
+            <label for="foreign">Foreign</label><br>
+            <input type="radio" id="local" name="visitor-type" value="local">
+            <label for="local">Local</label><br><br>
+            <!-- Date of Visit -->
+            <label for="date">Date of Visit:</label>
+            <input type="date" id="date" name="date" required><br>
+
+        </form>
+
+        <!-- 3. Experience Rating-->
+
+        <h1>Experience Rating</h1>
+        <form id="experience-rating-form">
+            <label>Cleanliness:</label><br>
+            <input type="radio" id="cleanliness-1" name="cleanliness" value="1" required>
+            <label for="cleanliness-1">1 ⭐</label><br>
+            <input type="radio" id="cleanliness-2" name="cleanliness" value="2">
+            <label for="cleanliness-2">2 ⭐</label><br>
+            <input type="radio" id="cleanliness-3" name="cleanliness" value="3">
+            <label for="cleanliness-3">3 ⭐</label><br>
+            <input type="radio" id="cleanliness-4" name="cleanliness" value="4">
+            <label for="cleanliness-4">4 ⭐</label><br>
+            <input type="radio" id="cleanliness-5" name="cleanliness" value="5">
+            <label for="cleanliness-5">5 ⭐</label><br><br>
+
+            <label>Amenities:</label><br>
+            <input type="checkbox" id="restrooms" name="amenities" value="Restrooms">
+            <label for="restrooms">Restrooms</label><br>
+            <input type="checkbox" id="parking" name="amenities" value="Parking">
+            <label for="parking">Parking</label><br>
+            <input type="checkbox" id="guides" name="amenities" value="Guides">
+            <label for="guides">Guides</label><br><br>
+
+            <label for="comments">Comments:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="50"></textarea><br><br>
+
+        </form>
+
+
+         <!-- Submit section -->
+         <!-- 3. Submit Button -->
+          <div class="submit-section">
+        <button type="submit">Submit Feedback</button>
+        </div>
+    </div>
+    </body>
+</html>
