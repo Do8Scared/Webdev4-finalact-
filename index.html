@@ -1,73 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Local Tourism Feedback System</title>
-        <link href="styles.css" rel="stylesheet">    
-    </head>
-
-    <body>
-        <!-- 1. Banner Image  -->
-         <div class="banner">
-            <img src="images/bannerimg.jpg" alt="Tourism Banner" />
-         </div>
-
-        <!-- Main Content -->
-        <!-- 2. Visitor Info -->
-         <div class="main-content">
-        <h1>Visitor Information</h1>
-        <form id="visitor-info-form">
-            <!-- Name -->
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required><br>
-              <!-- Foreign or Local -->
-            <label for="nationality">Nationality:</label><br>
-            <input type="radio" id="foreign" name="visitor-type" value="foreign" required>
-            <label for="foreign">Foreign</label><br>
-            <input type="radio" id="local" name="visitor-type" value="local">
-            <label for="local">Local</label><br><br>
-            <!-- Date of Visit -->
-            <label for="date">Date of Visit:</label>
-            <input type="date" id="date" name="date" required><br>
-
-        </form>
-
-        <!-- 3. Experience Rating-->
-
-        <h1>Experience Rating</h1>
-        <form id="experience-rating-form">
-            <label>Cleanliness:</label><br>
-            <input type="radio" id="cleanliness-1" name="cleanliness" value="1" required>
-            <label for="cleanliness-1">1 ⭐</label><br>
-            <input type="radio" id="cleanliness-2" name="cleanliness" value="2">
-            <label for="cleanliness-2">2 ⭐</label><br>
-            <input type="radio" id="cleanliness-3" name="cleanliness" value="3">
-            <label for="cleanliness-3">3 ⭐</label><br>
-            <input type="radio" id="cleanliness-4" name="cleanliness" value="4">
-            <label for="cleanliness-4">4 ⭐</label><br>
-            <input type="radio" id="cleanliness-5" name="cleanliness" value="5">
-            <label for="cleanliness-5">5 ⭐</label><br><br>
-
-            <label>Amenities:</label><br>
-            <input type="checkbox" id="restrooms" name="amenities" value="Restrooms">
-            <label for="restrooms">Restrooms</label><br>
-            <input type="checkbox" id="parking" name="amenities" value="Parking">
-            <label for="parking">Parking</label><br>
-            <input type="checkbox" id="guides" name="amenities" value="Guides">
-            <label for="guides">Guides</label><br><br>
-
-            <label for="comments">Comments:</label><br>
-            <textarea id="comments" name="comments" rows="4" cols="50"></textarea><br><br>
-
-        </form>
-
-
-         <!-- Submit section -->
-         <!-- 3. Submit Button -->
-          <div class="submit-section">
-        <button type="submit">Submit Feedback</button>
-        </div>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Tourism Feedback System</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+ 
+</style>
+</head>
+<body>
+ 
+<!-- BANNER -->
+<div class="banner">
+  <img src="images/bannerimg.jpg" alt="Tourism Banner" />
+  <div class="banner-overlay">
+    <div class="banner-eyebrow">
+      <div class="banner-eyebrow-line"></div>
+      <span>Official Visitor Survey</span>
     </div>
-    </body>
+    <h1 class="banner-title">
+      Share Your <em>Tourism</em><br>Experience With Us
+    </h1>
+    <p class="banner-subtitle">
+      Your feedback helps us improve local tourism for every visitor.
+      This short survey takes only a few minutes to complete.
+    </p>
+  </div>
+  <div class="banner-bottom-bar"></div>
+</div>
+ 
+<!-- MAIN CONTENT -->
+<div class="page-wrapper">
+ 
+  <!-- SECTION 1: Visitor Information -->
+  <div class="section-header">
+    <div class="section-number">1</div>
+    <h2>Visitor Information</h2>
+    <div class="section-rule"></div>
+  </div>
+ 
+  <div class="form-card">
+    <form id="visitor-info-form" novalidate>
+ 
+      <div class="field-group">
+        <label class="field-label" for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="e.g. Maria Santos" required>
+      </div>
+ 
+      <div class="form-divider"></div>
+ 
+      <div class="field-group">
+        <label class="field-label">Visitor Type</label>
+        <div class="radio-group" style="flex-direction: row; gap: 12px;">
+          <div class="radio-item">
+            <input type="radio" id="foreign" name="visitor-type" value="foreign" required>
+            <label for="foreign">🌏 Foreign Visitor</label>
+          </div>
+          <div class="radio-item">
+            <input type="radio" id="local" name="visitor-type" value="local">
+            <label for="local">🏡 Local Resident</label>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="form-divider"></div>
+ 
+      <div class="field-group">
+        <label class="field-label" for="date">Date of Visit</label>
+        <input type="date" id="date" name="date" required>
+      </div>
+ 
+    </form>
+  </div>
+ 
+  <!-- SECTION 2: Experience Rating -->
+  <div class="section-header">
+    <div class="section-number">2</div>
+    <h2>Rate Your Experience</h2>
+    <div class="section-rule"></div>
+  </div>
+ 
+  <div class="form-card">
+    <form id="experience-rating-form" novalidate>
+ 
+      <div class="field-group">
+        <label class="field-label">Cleanliness</label>
+        <span class="field-hint">How clean did you find the area during your visit?</span>
+        <div class="star-row">
+          <div class="star-option"><input type="radio" id="c1" name="cleanliness" value="1" required><label for="c1">⭐ 1</label></div>
+          <div class="star-option"><input type="radio" id="c2" name="cleanliness" value="2"><label for="c2">⭐ 2</label></div>
+          <div class="star-option"><input type="radio" id="c3" name="cleanliness" value="3"><label for="c3">⭐ 3</label></div>
+          <div class="star-option"><input type="radio" id="c4" name="cleanliness" value="4"><label for="c4">⭐ 4</label></div>
+          <div class="star-option"><input type="radio" id="c5" name="cleanliness" value="5"><label for="c5">⭐ 5</label></div>
+        </div>
+      </div>
+ 
+      <div class="form-divider"></div>
+ 
+      <div class="field-group">
+        <label class="field-label">Amenities Available</label>
+        <span class="field-hint">Select all that were available during your visit.</span>
+        <div class="amenity-group">
+          <div class="amenity-option">
+            <input type="checkbox" id="restrooms" name="amenities" value="Restrooms">
+            <label for="restrooms">🚻 Restrooms</label>
+          </div>
+          <div class="amenity-option">
+            <input type="checkbox" id="parking" name="amenities" value="Parking">
+            <label for="parking">🅿️ Parking</label>
+          </div>
+          <div class="amenity-option">
+            <input type="checkbox" id="guides" name="amenities" value="Guides">
+            <label for="guides">🗺️ Tour Guides</label>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="form-divider"></div>
+ 
+      <div class="field-group">
+        <label class="field-label" for="comments">Additional Comments</label>
+        <span class="field-hint">What did you enjoy most? What could be improved?</span>
+        <textarea id="comments" name="comments" placeholder="Share your thoughts here…"></textarea>
+      </div>
+ 
+    </form>
+  </div>
+ 
+  <!-- SUBMIT -->
+  <div class="submit-section">
+    <p class="submit-note">All responses are anonymous and used solely to improve visitor experience.</p>
+    <button class="btn-submit" type="submit">Submit Feedback</button>
+  </div>
+ 
+</div>
+</body>
 </html>
